@@ -1,0 +1,21 @@
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 12% 12%, rgba(13, 59, 102, 0.12), transparent 35%),
+    radial-gradient(circle at 88% 20%, rgba(238, 150, 75, 0.12), transparent 32%),
+    #f3f7fa;
+  min-height: 100vh;
+}
+
+a {
+  color: #0d3b66;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
